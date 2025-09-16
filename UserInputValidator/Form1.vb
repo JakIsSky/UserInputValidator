@@ -3,7 +3,6 @@
         Try
             Dim age As Integer = Convert.ToInt32(txtAge.Text())
             lblDisplay.Text = "Age: " & age.ToString()
-
             If (age < 0) Then
                 Throw New Exception("Age cannot be negative.")
             End If

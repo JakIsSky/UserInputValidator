@@ -34,7 +34,7 @@ Partial Class Form1
         Me.btnAge.Name = "btnAge"
         Me.btnAge.Size = New System.Drawing.Size(75, 23)
         Me.btnAge.TabIndex = 0
-        Me.btnAge.Text = "Enter"
+        Me.btnAge.Text = "ENTER"
         Me.btnAge.UseVisualStyleBackColor = True
         '
         'txtAge
